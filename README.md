@@ -51,10 +51,10 @@ branding and digital creative work.
 
 ## 📫 Connect With Me
 
-- Instagram: YOUR_INSTAGRAM_LINK
-- Facebook: YOUR_FACEBOOK_LINK
-- LinkedIn: YOUR_LINKEDIN_LINK
-- Portfolio: YOUR_WEBSITE_LINK
+- Instagram: 
+- Facebook:
+- LinkedIn: 
+- Portfolio:
 
 ---
 
