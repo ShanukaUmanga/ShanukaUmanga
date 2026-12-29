@@ -1,0 +1,29 @@
+SHANEX PROFILE V2 — UPLOAD GUIDE
+
+IMPORTANT: Ask the user to upload a separate, clear portrait photo before making the final cutout profile image. The monitor screenshot is not suitable as a portrait source. Background removal is not included yet because no original portrait file was supplied.
+
+1) Replace README.md in https://github.com/ShanukaUmanga/ShanukaUmanga with this pack's README.md.
+2) Upload assets/shanex-banner.gif to the repository at exactly: assets/shanex-banner.gif
+3) Upload assets/creative-matrix.gif to exactly: assets/creative-matrix.gif
+4) Create .github/workflows/snake.yml and paste the matching file.
+5) Create .github/workflows/refresh-projects.yml and paste the matching file.
+6) Create scripts/update_projects.py and paste the matching file.
+7) Open Actions and enable workflows if GitHub asks.
+8) Run "Generate contribution snake" once, then run "Refresh featured projects" once.
+9) Check the profile page after a minute or two.
+
+FOLDER TREE:
+README.md
+assets/shanex-banner.gif
+assets/creative-matrix.gif
+.github/workflows/snake.yml
+.github/workflows/refresh-projects.yml
+scripts/update_projects.py
+
+NOTES:
+- The 53 x 7 creative matrix is decorative, animated, and cycles phrases/colors. It is NOT real GitHub contribution data.
+- The real GitHub contribution calendar remains the native profile calendar.
+- The snake workflow uses actual GitHub contribution data.
+- The projects workflow updates a marked README section with the six most recently pushed public, non-fork repositories.
+- Third-party social badge URLs assume the same username on each platform; edit them if a platform profile URL differs.
+- GitHub does not run arbitrary JavaScript inside README. Animation is provided through GIF/SVG images.
