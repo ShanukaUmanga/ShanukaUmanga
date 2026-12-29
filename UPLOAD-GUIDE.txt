@@ -1,50 +1,35 @@
-SHANEX GITHUB PROFILE — COMPLETE V3 PACK
+SHANEX GITHUB PROFILE — V5 CLEAN PREMIUM EDITION
 
-Repository:
-https://github.com/ShanukaUmanga/ShanukaUmanga
+Repository: https://github.com/ShanukaUmanga/ShanukaUmanga
+
+WHAT CHANGED
+- Removed the decorative 53 x 7 animated square matrix.
+- Removed the broken third-party contribution snake image and unreliable live-stat images.
+- Replaced the banner with a calm premium navy / champagne-gold / teal / violet theme.
+- The banner changes one short phrase and its accent colour slowly; small stars gently twinkle.
+- No scrolling text or typewriter effect. Social links are visible near the top.
+- Featured public projects can refresh automatically.
 
 FILES TO UPLOAD
-- README.md
-- assets/shanex-hero.gif
-- assets/shanuka-portrait.png
-- assets/creative-matrix.gif
-- .github/workflows/snake.yml
-- .github/workflows/refresh-projects.yml
-- scripts/update_projects.py
+1. README.md
+2. assets/shanex-hero.gif
+3. assets/shanuka-portrait.png
+4. scripts/update_projects.py
+5. .github/workflows/refresh-projects.yml
 
 UPLOAD STEPS
 1. Download and extract this ZIP.
-2. Open the profile repository URL above.
-3. Open README.md, click Edit, replace all old content with the new README.md content, and commit.
-4. Create the assets folder if it does not exist: choose Add file > Create new file, enter assets/.gitkeep as the filename, and commit.
-5. Open the assets folder in GitHub, choose Add file > Upload files, and upload these three files from the extracted assets folder: shanex-hero.gif, shanuka-portrait.png, creative-matrix.gif. Commit the upload.
-6. Add scripts/update_projects.py by creating that exact path and pasting its content.
-7. Add .github/workflows/snake.yml and .github/workflows/refresh-projects.yml. Use Add file > Create new file and enter each full path exactly.
-8. Open Actions. Enable workflows if GitHub prompts you.
-9. Run "Generate contribution snake" once.
-10. Run "Refresh featured projects" once.
-11. Refresh your GitHub profile after the workflows finish.
-
-EXPECTED STRUCTURE
-ShanukaUmanga/
-├── README.md
-├── assets/
-│   ├── shanex-hero.gif
-│   ├── shanuka-portrait.png
-│   └── creative-matrix.gif
-├── scripts/
-│   └── update_projects.py
-└── .github/
-    └── workflows/
-        ├── snake.yml
-        └── refresh-projects.yml
-
-ABOUT THE PORTRAIT
-The portrait is a transparent PNG cutout based on the second photo you supplied. The animated hero banner uses the cutout. Keep the PNG in assets/ with the exact filename above.
+2. Open https://github.com/ShanukaUmanga/ShanukaUmanga
+3. Replace README.md content with this package's README.md and commit.
+4. In assets/, upload shanex-hero.gif and shanuka-portrait.png.
+5. Create scripts/update_projects.py with Add file > Create new file and paste the included file.
+6. Create .github/workflows/refresh-projects.yml with the exact path and paste the included workflow.
+7. Open Actions, enable workflows if prompted, and run Refresh featured projects once.
+8. Refresh the profile page.
 
 IMPORTANT
-- The 53 × 7 animated matrix is a decorative color/word animation, not actual contribution history.
-- The snake animation uses GitHub contribution data and is published to the output branch by GitHub Actions.
-- The project updater refreshes the six most recently pushed public, non-fork repositories in the marked README section.
-- Social links use the handle umangashanuka; verify each platform URL is correct for your account.
-- The typing SVG is hosted by a third-party service; if it is unavailable, the local animated hero banner still works.
+- This version intentionally removes the broken snake image. GitHub's real contribution calendar remains on the profile page itself.
+- GitHub README does not execute JavaScript or CSS. The gentle phrase and star changes are built into the GIF.
+- The GIF has a slow 12-second cycle; phrases hold rather than scroll or type.
+- Social URLs use umangashanuka; verify each platform opens the intended account.
+- Automatic project refresh lists public, non-fork repositories only.
