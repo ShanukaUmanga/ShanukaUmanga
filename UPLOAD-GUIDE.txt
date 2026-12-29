@@ -1,35 +1,16 @@
-SHANEX GITHUB PROFILE — V5 CLEAN PREMIUM EDITION
+SHANEX GITHUB PROFILE V6 — GRID RESTORED
 
-Repository: https://github.com/ShanukaUmanga/ShanukaUmanga
+This version restores the 53-column x 7-row square activity grid, with a polished slow color flow in the same navy / teal / blue / violet / champagne palette.
 
-WHAT CHANGED
-- Removed the decorative 53 x 7 animated square matrix.
-- Removed the broken third-party contribution snake image and unreliable live-stat images.
-- Replaced the banner with a calm premium navy / champagne-gold / teal / violet theme.
-- The banner changes one short phrase and its accent colour slowly; small stars gently twinkle.
-- No scrolling text or typewriter effect. Social links are visible near the top.
-- Featured public projects can refresh automatically.
+Upload these files to https://github.com/ShanukaUmanga/ShanukaUmanga:
+- README.md
+- assets/shanex-hero.gif
+- assets/shanuka-portrait.png
+- assets/shanex-activity-grid.gif
+- scripts/update_projects.py
+- .github/workflows/refresh-projects.yml
 
-FILES TO UPLOAD
-1. README.md
-2. assets/shanex-hero.gif
-3. assets/shanuka-portrait.png
-4. scripts/update_projects.py
-5. .github/workflows/refresh-projects.yml
+Use exact paths. Replace the README and keep the other files in the matching folders.
+Then open Actions and run "Refresh featured projects".
 
-UPLOAD STEPS
-1. Download and extract this ZIP.
-2. Open https://github.com/ShanukaUmanga/ShanukaUmanga
-3. Replace README.md content with this package's README.md and commit.
-4. In assets/, upload shanex-hero.gif and shanuka-portrait.png.
-5. Create scripts/update_projects.py with Add file > Create new file and paste the included file.
-6. Create .github/workflows/refresh-projects.yml with the exact path and paste the included workflow.
-7. Open Actions, enable workflows if prompted, and run Refresh featured projects once.
-8. Refresh the profile page.
-
-IMPORTANT
-- This version intentionally removes the broken snake image. GitHub's real contribution calendar remains on the profile page itself.
-- GitHub README does not execute JavaScript or CSS. The gentle phrase and star changes are built into the GIF.
-- The GIF has a slow 12-second cycle; phrases hold rather than scroll or type.
-- Social URLs use umangashanuka; verify each platform opens the intended account.
-- Automatic project refresh lists public, non-fork repositories only.
+The square grid is a decorative animated showcase, not actual contribution data. GitHub's real contribution calendar remains native to your profile.

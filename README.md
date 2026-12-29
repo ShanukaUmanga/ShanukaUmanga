@@ -90,14 +90,27 @@ Explore my public repositories and experiments.
 </table>
 <!-- AUTO-PROJECTS:END -->
 
+## Creative Activity Grid
+
+<div align="center">
+<img src="assets/shanex-activity-grid.gif" width="100%" alt="Animated 53-column by 7-row colorful activity grid">
+<sub>Animated creative showcase grid — a visual design element, not actual GitHub contribution data.</sub>
+</div>
+
 ## GitHub Activity
 
 <div align="center">
-<a href="https://github.com/ShanukaUmanga?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20MY%20REPOSITORIES-Explore%20Projects-253449?style=for-the-badge&logo=github&logoColor=E7C77A" alt="View GitHub repositories"></a>
-<a href="https://github.com/ShanukaUmanga"><img src="https://img.shields.io/badge/CONTRIBUTION%20HISTORY-View%20GitHub%20Profile-253449?style=for-the-badge&logo=github&logoColor=79D3CD" alt="View contribution history"></a>
+
+<a href="https://github.com/ShanukaUmanga?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20MY%20REPOSITORIES-Explore%20Projects-253449?style=for-the-badge&logo=github&logoColor=E7C77A" alt="View GitHub repositories">
+</a>
+<a href="https://github.com/ShanukaUmanga">
+<img src="https://img.shields.io/badge/CONTRIBUTION%20HISTORY-View%20GitHub%20Profile-253449?style=for-the-badge&logo=github&logoColor=79D3CD" alt="View contribution history">
+</a>
+
 </div>
 
-<p align="center"><sub>Your authentic contribution calendar is displayed by GitHub on your profile page. This README intentionally avoids third-party contribution images that can fail to load.</sub></p>
+<p align="center"><sub>Your authentic contribution calendar is displayed by GitHub on your profile page. The animated grid above is a separate creative visual.</sub></p>
 
 ---
 
