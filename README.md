@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/shanex-hero.gif" width="100%" alt="SHANEX STUDIO — Shanuka Umanga animated profile banner" />
+<img src="assets/glass-welcome.gif" width="100%" alt="SHANEX STUDIO glassmorphism welcome banner for Shanuka Umanga">
 
 **Creative Developer · Graphic & UI/UX Designer · Digital Creator**
 
@@ -12,8 +12,8 @@
 <a href="https://linkedin.com/in/umangashanuka"><img src="https://img.shields.io/badge/LinkedIn-@umangashanuka-3C8EAD?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://www.youtube.com/@umangashanuka"><img src="https://img.shields.io/badge/YouTube-@umangashanuka-BB5555?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 
-<br/>
-<a href="https://github.com/ShanukaUmanga"><img src="https://komarev.com/ghpvc/?username=ShanukaUmanga&style=for-the-badge&color=C6A45D&label=PROFILE+VIEWS" alt="Live profile view counter"></a>
+<br>
+<a href="https://komarev.com/ghpvc/?username=ShanukaUmanga"><img src="https://komarev.com/ghpvc/?username=ShanukaUmanga&style=for-the-badge&color=C6A45D&label=PROFILE+VIEWS" alt="Live profile view counter"></a>
 <a href="https://github.com/ShanukaUmanga?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC%20REPOSITORIES-C6A45D?style=for-the-badge&logo=github&logoColor=111111" alt="Public repositories"></a>
 
 </div>
@@ -29,11 +29,11 @@ I'm **Shanuka Umanga**, a creative developer and designer from Sri Lanka. I enjo
 - **Interests:** Branding, education technology and creative automation
 - **Approach:** Learn continuously. Design intentionally. Build with purpose.
 
-## My Creative Journey
+## One Square at a Time
 
 <div align="center">
-<img src="assets/shanex-activity-grid.gif" width="100%" alt="Animated square-pixel words SHANUKA, CREATIVE, BRANDING and LEARNING">
-<sub>One square at a time — a creative activity visual, not actual GitHub contribution counts.</sub>
+<img src="assets/single-glass-pixel-matrix.gif" width="100%" alt="One animated 53 by 7 square pixel matrix slowly morphing through SHANUKA, CREATIVE, BRANDING, LEARNING, INNOVATE and SHANEX">
+<sub>One continuous 53 × 7 pixel matrix — the words and colors transition inside the same grid.</sub>
 </div>
 
 ## What I Do
@@ -98,16 +98,16 @@ Discover my other public projects and experiments.
 </table>
 <!-- AUTO-PROJECTS:END -->
 
-## GitHub & Live Activity
+## GitHub Activity
 
 <div align="center">
 <a href="https://github.com/ShanukaUmanga"><img src="https://img.shields.io/badge/GITHUB-ShanukaUmanga-202938?style=for-the-badge&logo=github&logoColor=C6A45D" alt="GitHub profile"></a>
 <a href="https://github.com/ShanukaUmanga?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-Explore%20Projects-202938?style=for-the-badge&logo=github&logoColor=8ED5CF" alt="Explore repositories"></a>
 </div>
 
-- Profile views are provided by the live counter above.
-- Featured public projects are refreshed automatically by GitHub Actions.
-- Your real contribution calendar is available directly on your GitHub profile.
+- Your actual contribution graph is shown by GitHub on your profile.
+- Featured public projects can be refreshed automatically with the included GitHub Actions workflow.
+- The profile view badge uses a third-party live counter.
 
 ---
 
