@@ -22,12 +22,19 @@
 
 ## Welcome
 
-I'm **Shanuka Umanga**, a creative developer and designer from Sri Lanka. I enjoy combining creativity and technology to build useful, thoughtful digital experiences.
+# Shanuka Umanga
 
-- **Founder:** SHANEX STUDIO
-- **Focus:** Web development, graphic design, UI/UX and digital products
-- **Interests:** Branding, education technology and creative automation
-- **Approach:** Learn continuously. Design intentionally. Build with purpose.
+### Creative Developer & Designer
+
+Founder of SHANEX STUDIO  
+Based in Sri Lanka 🇱🇰
+
+I enjoy combining creativity and technology
+to build meaningful digital experiences.
+
+- Focus: Web Development, Graphic Design & UI/UX
+- Interests: Branding, Digital Products & Creative Technology
+- Mission: Learn continuously. Design intentionally. Build with purpose.
 
 ## One Square at a Time
 
